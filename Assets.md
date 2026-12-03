@@ -80,10 +80,22 @@
 |assets/bundled/prefabs/ui/engine2/developertools/serveradmin/ugc/serveradmin_ugc_stub_expand.asset|
 |assets/bundled/prefabs/ui/engine2/developertools/toggletools/engineui2_toggletools_layer.asset|
 |assets/bundled/prefabs/ui/lootpanels/styles/vending/vendingcustomer_buystyle.asset|
+|assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_character_button.asset|
 |assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_main_button.asset|
 |assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_optionsbtn_grey.asset|
+|assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_optionsbtn_premium.asset|
 |assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_optionsbtn_warning.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/demos/buttonrow_demolist.asset|
+|assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premium_managebutton.asset|
+|assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premium_planbutton.asset|
+|assets/bundled/prefabs/ui/menu2/_modals/premium/premiumcrateshowcasepost.asset|
+|assets/bundled/prefabs/ui/menu2/_modals/premium/premiumskinviewerpost.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/_styles/menuui2_charactercreator_cancel.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/_styles/menuui2_charactercreator_lockin.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/charactericonexposure_rrp.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/charactershotsettings.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/characterstagescene_rrp.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/character creator/resources/charactercreatormanifest.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/home/_styles/menuui2_chat_collapse_button.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/home/_styles/menuui2_chat_inputfield.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/home/_styles/menuui2_hero_changelog.asset|
@@ -131,6 +143,7 @@
 |assets/bundled/prefabs/ui/menu2/_pages/settings/_styles/menuui2_settings_searchbar.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/settings/_styles/menuui2_settings_searchbar_cancelbutton.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/settings/_styles/menuui2_settings_tabstyle.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/settings/gamesettings.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/_styles/menuui2_settings_gesturelistbutton_locked.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/_styles/menuui2_settings_gesturelistbutton_unlocked.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/settings/gestures/_styles/menuui2_settings_gesturereset.asset|
@@ -142,6 +155,7 @@
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/cart/menuui2_popup_cartbutton.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/cart/menuui2_popup_cartbutton_dark.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/cart/menuui2_popup_cartbutton_incart.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/store/_styles/cart/menuui2_popup_cartbutton_yellow.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/menuui2_popup_buttoncart.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/menuui2_popup_buttongray.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/_styles/menuui2_popup_buttongreen.asset|
@@ -156,11 +170,9 @@
 |assets/bundled/prefabs/ui/menu2/_pages/store/navigation/styles/menuui2_store_tabbutton.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/navigation/styles/menuui2_store_tabstyle.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/navigation/styles/menuui2_store_tabsubbutton.asset|
-|assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/main_base_skinviewer.asset|
+|assets/bundled/prefabs/ui/menu2/_pages/store/navigation/styles/menuui2_store_tabsubbutton_green.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/main_base_skinviewer_rrp.asset|
-|assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/main_biome_skinviewer.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/main_biome_skinviewer_rrp.asset|
-|assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/sharpen_vignette_skinviewer.asset|
 |assets/bundled/prefabs/ui/menu2/_pages/store/skinviewer/postfx/sharpen_vignette_skinviewer_rrp.asset|
 |assets/bundled/prefabs/ui/menu2/_styles/menuui2_button_blacktransparent.asset|
 |assets/bundled/prefabs/ui/menu2/_styles/menuui2_button_closeicon.asset|
@@ -203,86 +215,47 @@
 |assets/content/config/entitycolourswaplookup.asset|
 |assets/content/config/powergridstageconfig.asset|
 |assets/content/developer/drawcollidersconfig.asset|
-|assets/content/image effects/postfx_volumes/building_exposure.asset|
 |assets/content/image effects/postfx_volumes/building_exposure_rrp.asset|
-|assets/content/image effects/postfx_volumes/candyworld.asset|
 |assets/content/image effects/postfx_volumes/candyworld_rrp.asset|
-|assets/content/image effects/postfx_volumes/cctv.asset|
-|assets/content/image effects/postfx_volumes/cctv_attackhelicopter.asset|
 |assets/content/image effects/postfx_volumes/cctv_attackhelicopter_rrp.asset|
-|assets/content/image effects/postfx_volumes/cctv_manpad.asset|
 |assets/content/image effects/postfx_volumes/cctv_manpad_rrp.asset|
-|assets/content/image effects/postfx_volumes/cctv_mlrs.asset|
 |assets/content/image effects/postfx_volumes/cctv_mlrs_rrp.asset|
 |assets/content/image effects/postfx_volumes/cctv_rrp.asset|
 |assets/content/image effects/postfx_volumes/cinematic_01_rrp.asset|
 |assets/content/image effects/postfx_volumes/cinematic_02_rrp.asset|
-|assets/content/image effects/postfx_volumes/cold.asset|
 |assets/content/image effects/postfx_volumes/cold_rrp.asset|
-|assets/content/image effects/postfx_volumes/dof_exposer.asset|
 |assets/content/image effects/postfx_volumes/dof_exposer_rrp.asset|
-|assets/content/image effects/postfx_volumes/explosion.asset|
 |assets/content/image effects/postfx_volumes/explosion_rrp.asset|
-|assets/content/image effects/postfx_volumes/flashbang.asset|
 |assets/content/image effects/postfx_volumes/flashbang_rrp.asset|
-|assets/content/image effects/postfx_volumes/hot.asset|
 |assets/content/image effects/postfx_volumes/hot_rrp.asset|
-|assets/content/image effects/postfx_volumes/hurt.asset|
 |assets/content/image effects/postfx_volumes/hurt_rrp.asset|
-|assets/content/image effects/postfx_volumes/hurtpunch.asset|
 |assets/content/image effects/postfx_volumes/hurtpunch_rrp.asset|
-|assets/content/image effects/postfx_volumes/low_oxygen.asset|
 |assets/content/image effects/postfx_volumes/low_oxygen_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_base.asset|
 |assets/content/image effects/postfx_volumes/main_base_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_arctic.asset|
 |assets/content/image effects/postfx_volumes/main_biome_arctic_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_arid.asset|
 |assets/content/image effects/postfx_volumes/main_biome_arid_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_deepsea.asset|
 |assets/content/image effects/postfx_volumes/main_biome_deepsea_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_jungle.asset|
 |assets/content/image effects/postfx_volumes/main_biome_jungle_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_temperate.asset|
 |assets/content/image effects/postfx_volumes/main_biome_temperate_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_biome_tundra.asset|
 |assets/content/image effects/postfx_volumes/main_biome_tundra_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_underground_monument_softened.asset|
 |assets/content/image effects/postfx_volumes/main_underground_monument_softened_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_underground_neutral.asset|
 |assets/content/image effects/postfx_volumes/main_underground_neutral_rrp.asset|
-|assets/content/image effects/postfx_volumes/main_underwater_lab.asset|
 |assets/content/image effects/postfx_volumes/main_underwater_lab_rrp.asset|
 |assets/content/image effects/postfx_volumes/mugshot_rrp.asset|
-|assets/content/image effects/postfx_volumes/nightlight.asset|
 |assets/content/image effects/postfx_volumes/nightlight_rrp.asset|
-|assets/content/image effects/postfx_volumes/nvg.asset|
 |assets/content/image effects/postfx_volumes/nvg_rrp.asset|
-|assets/content/image effects/postfx_volumes/player_preview.asset|
 |assets/content/image effects/postfx_volumes/player_preview_rrp.asset|
-|assets/content/image effects/postfx_volumes/radiation.asset|
 |assets/content/image effects/postfx_volumes/radiation_rrp.asset|
-|assets/content/image effects/postfx_volumes/screen_blur.asset|
-|assets/content/image effects/postfx_volumes/screen_blur_heavy.asset|
 |assets/content/image effects/postfx_volumes/screen_blur_heavy_rrp.asset|
 |assets/content/image effects/postfx_volumes/screen_blur_rrp.asset|
 |assets/content/image effects/postfx_volumes/screen_blur_ui_rrp.asset|
-|assets/content/image effects/postfx_volumes/sharpen_vignette.asset|
 |assets/content/image effects/postfx_volumes/sharpen_vignette_rrp.asset|
-|assets/content/image effects/postfx_volumes/skin_viewer.asset|
 |assets/content/image effects/postfx_volumes/skin_viewer_rrp.asset|
-|assets/content/image effects/postfx_volumes/submarine_dof.asset|
 |assets/content/image effects/postfx_volumes/submarine_dof_rrp.asset|
-|assets/content/image effects/postfx_volumes/temporalantialiasing.asset|
 |assets/content/image effects/postfx_volumes/temporalantialiasing_rrp.asset|
-|assets/content/image effects/postfx_volumes/wantedposter_polaroid.asset|
 |assets/content/image effects/postfx_volumes/wantedposter_polaroid_rrp.asset|
-|assets/content/image effects/postfx_volumes/wantedposter_sepia.asset|
 |assets/content/image effects/postfx_volumes/wantedposter_sepia_rrp.asset|
-|assets/content/image effects/postfx_volumes/water.asset|
-|assets/content/image effects/postfx_volumes/water_blur_wiggle.asset|
 |assets/content/image effects/postfx_volumes/water_blur_wiggle_rrp.asset|
-|assets/content/image effects/postfx_volumes/water_goggles.asset|
 |assets/content/image effects/postfx_volumes/water_goggles_rrp.asset|
 |assets/content/image effects/postfx_volumes/water_rrp.asset|
 |assets/content/nature/ores/sound/ore-break-001.asset|
@@ -560,6 +533,8 @@
 |assets/content/player/clothing/hair/ponytail/player.hairset.female.ponytail.asset|
 |assets/content/player/clothing/hair/ponytail/player.hairset.male.bun.asset|
 |assets/content/player/clothing/hair/ponytail/player.hairset.male.ponytail.asset|
+|assets/content/player/clothing/skin/core/materials/shared/eyes/player.eyecolours.dark.asset|
+|assets/content/player/clothing/skin/core/materials/shared/eyes/player.eyecolours.light.asset|
 |assets/content/player/clothing/skin/female.asian.subset.asset|
 |assets/content/player/clothing/skin/female.dark.subset.asset|
 |assets/content/player/clothing/skin/female.light.subset.asset|
@@ -606,6 +581,15 @@
 |assets/content/player/clothing/skin/player.skinset.mannequin.asset|
 |assets/content/player/clothing/special/wolf head dress/hat.wolf.skinnable.asset|
 |assets/content/player/server side ragdoll bone pos data.asset|
+|assets/content/premium/launchreward/foundersdoorsbundle.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-latch-open.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-lid-open.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-reverse-riser.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-shake.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-shimmer-loop.asset|
+|assets/content/premium/premiumcrate/sound/premium-crate-side-latches-open.asset|
+|assets/content/premium/premiummarker.asset|
+|assets/content/premium/premiumpackmanifest.asset|
 |assets/content/properties/armor/armor.all.asset|
 |assets/content/properties/armor/armor.body.asset|
 |assets/content/properties/armor/armor.bodylegs.asset|
@@ -2925,6 +2909,7 @@
 |assets/content/props/supermarket freezer/sound/supermarket-freezer-loop.asset|
 |assets/content/props/supermarket freezer/sound/supermarket-freezer-open.asset|
 |assets/content/props/train_tunnels/barricade-damage.asset|
+|assets/content/renderpipelinesettings/characterstagerenderer.asset|
 |assets/content/renderpipelinesettings/defaultrustrenderer.asset|
 |assets/content/renderpipelinesettings/emptyrustrenderer.asset|
 |assets/content/renderpipelinesettings/paintablerenderer.asset|
@@ -3186,6 +3171,8 @@
 |assets/content/sound/ambience/rain/ambience-snow-fall.asset|
 |assets/content/sound/ambience/rain/ambience-snow-fall-heavy.ambience-def.asset|
 |assets/content/sound/ambience/rain/ambience-snow-fall-heavy.asset|
+|assets/content/sound/ambience/rain/roof-rain-sounds.asset|
+|assets/content/sound/ambience/rain/temprainfx/rainonroof_metal.asset|
 |assets/content/sound/ambience/river/ambience-river.ambience-def.asset|
 |assets/content/sound/ambience/river/ambience-river-base.ambience-list.asset|
 |assets/content/sound/ambience/river/river-loop.asset|
@@ -5265,6 +5252,11 @@
 |assets/content/ui/gameui/notices/level-up-notice.asset|
 |assets/content/ui/gameui/notices/notice-close.asset|
 |assets/content/ui/gameui/notices/xp-gain-notice.asset|
+|assets/content/ui/map/mapnotestyle.asset|
+|assets/content/ui/tattoo/stencils/dlc/premium.cobalt.pack/cobalt.pack.tattoos.asset|
+|assets/content/ui/tattoo/stencils/dlc/premium.cobalt.pack/cobalt.tattoo.combatknifehelix.asset|
+|assets/content/ui/tattoo/stencils/dlc/premium.cobalt.pack/cobalt.tattoo.keycards.asset|
+|assets/content/ui/tattoo/stencils/dlc/premium.cobalt.pack/cobalt.tattoo.scientistbomb.asset|
 |assets/content/vehicles/attackhelicopter/sound/attack-helicopter-alarm-lock.asset|
 |assets/content/vehicles/attackhelicopter/sound/attack-helicopter-alarm-radar-warning.asset|
 |assets/content/vehicles/attackhelicopter/sound/attack-helicopter-change-seat.asset|
@@ -6180,8 +6172,8 @@
 |assets/editor/rust/icongeneratormanifest.asset|
 |assets/editor/rust/terrainmeshbakesettings.asset|
 |assets/editor/rust/terraintomeshutilityconfig.asset|
-|assets/editor/rust/tools/fsm/testfsm.asset|
 |assets/manifest.asset|
+|assets/panels/resources/panelsshaders.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_hard.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_normal.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_soft.asset|
@@ -6294,9 +6286,11 @@
 |assets/prefabs/building/door.double.hinged/door.double.hinged.metal.skinnable.asset|
 |assets/prefabs/building/door.double.hinged/door.double.hinged.toptier.skinnable.asset|
 |assets/prefabs/building/door.double.hinged/door.double.hinged.wood.skinnable.asset|
+|assets/prefabs/building/door.double.hinged/skins/premium_founders_door_double/door.double.hinged.metal.founders.skin.asset|
 |assets/prefabs/building/door.hinged/door.hinged.metal.skinnable.asset|
 |assets/prefabs/building/door.hinged/door.hinged.toptier.skinnable.asset|
 |assets/prefabs/building/door.hinged/door.hinged.wood.skinnable.asset|
+|assets/prefabs/building/door.hinged/skins/premium_founders_door/door.hinged.metal.founders.skin.asset|
 |assets/prefabs/building/door.hinged/sound/metal-door-deploy.asset|
 |assets/prefabs/building/door.hinged/sound/wood-door-deploy.asset|
 |assets/prefabs/building/floor.grill/sound/floor-grill-deploy.asset|
@@ -6349,6 +6343,8 @@
 |assets/prefabs/building/wall.frame.shopfront/wall.frame.shopfront.metal.skinnable.asset|
 |assets/prefabs/building/wall.window.bars/sound/window-bars-metal-deploy.asset|
 |assets/prefabs/building/wall.window.bars/sound/window-bars-wood-deploy.asset|
+|assets/prefabs/building/wall.window.embrasure/shutter.metal.embrasure.a.skinnable.asset|
+|assets/prefabs/building/wall.window.embrasure/shutter.metal.embrasure.b.skinnable.asset|
 |assets/prefabs/building/wall.window.embrasure/sound/window-embrasure-deploy.asset|
 |assets/prefabs/building/wall.window.reinforcedglass/sound/reinforced-glass-window-deploy.asset|
 |assets/prefabs/building/wall.window.reinforcedglass/wall.window.glass.reinforced.skinnable.asset|
@@ -6541,6 +6537,7 @@
 |assets/prefabs/clothes/vest.knightsarmour/cloth.knightarmour.asset|
 |assets/prefabs/clothes/vest.knightsarmour/player_skeleton.knightarmour.asset|
 |assets/prefabs/clothes/vest.knightsarmour/vest.knightarmour.skin.asset|
+|assets/prefabs/clothes/vest.metal.cobalt/vest.metal.cobalt.skin.asset|
 |assets/prefabs/clothes/vest.metal/vest.metal.skinnable.asset|
 |assets/prefabs/clothes/vest.metal/vest.metal_ice/metal.plate.torso.icevest.skin.asset|
 |assets/prefabs/clothes/vest.roadsign/vest.roadsign.skinnable.asset|
@@ -7187,6 +7184,12 @@
 |assets/prefabs/deployable/survivalfishtrap/sound/fish-trap-open.asset|
 |assets/prefabs/deployable/table/sound/table-deploy.asset|
 |assets/prefabs/deployable/table/table.deployed.skinnable.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-chair-deploy.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-chair-dismount.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-chair-mount.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-chair-ui-drop.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-chair-ui-grab.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-gun-movement-loop.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/experiment.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/workbench-tier-1-close.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/workbench-tier-1-deploy.asset|
@@ -7402,6 +7405,7 @@
 |assets/prefabs/io/electric/switches/gearbox/sounds/gearbox-start.asset|
 |assets/prefabs/io/electric/switches/gearbox/sounds/gearbox-stop.asset|
 |assets/prefabs/locks/keypad/lock.code.skinnable.asset|
+|assets/prefabs/locks/keypad/skins/cobalt_codelock/lock.code.cobalt.skin.asset|
 |assets/prefabs/locks/keypad/skins/codelock_a_pilot/lock.code.a.pilot.skin.asset|
 |assets/prefabs/locks/keypad/sound/lock-code-denied.asset|
 |assets/prefabs/locks/keypad/sound/lock-code-deploy.asset|
@@ -8564,6 +8568,10 @@
 |assets/prefabs/tools/surveycharge/sound/survey-charge-deploy.asset|
 |assets/prefabs/tools/surveycharge/sound/survey-charge-deploy-3p.asset|
 |assets/prefabs/tools/surveycharge/sound/survey-charge-fuse-loop.asset|
+|assets/prefabs/tools/tattoo_gun/sound/keycard_swing.asset|
+|assets/prefabs/tools/tattoo_gun/sound/keycard_swipe.asset|
+|assets/prefabs/tools/tattoo_gun/sound/tattoo-gun-deploy.asset|
+|assets/prefabs/tools/tattoo_gun/sound/tattoo-gun-unequip.asset|
 |assets/prefabs/tools/wire/electric color settings.asset|
 |assets/prefabs/tools/wire/fluidic color settings.asset|
 |assets/prefabs/tools/wire/industrial color settings.asset|
@@ -8744,6 +8752,8 @@
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/ceilingpaper.manor.skin.asset|
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/floorpaper.cultist.tile.skin.asset|
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/wallpaper.derelict.wood.skin.asset|
+|assets/prefabs/wallpaper/skins/premium/cobalt/skin_assets/wallpaper.cobalt.atom.skin.asset|
+|assets/prefabs/wallpaper/skins/premium/cobalt/skin_assets/wallpaper.cobalt.helix.skin.asset|
 |assets/prefabs/wallpaper/sound/wallpaper-deploy.asset|
 |assets/prefabs/wallpaper/sound/wallpaper-place.asset|
 |assets/prefabs/wallpaper/sound/wallpaper-place-viewmodel.asset|
@@ -8766,6 +8776,7 @@
 |assets/prefabs/weapon mods/charms/charm_prefabs/canbe_charms/frogboots/accessory.frog.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/genericcircle/accessory.circle.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/pixelsmg/accessory.smg.asset|
+|assets/prefabs/weapon mods/charms/charm_prefabs/vip_charms/charm_cobalt/accessory.cobalt.asset|
 |assets/prefabs/weapon mods/charms/cm_charm.asset|
 |assets/prefabs/weapon mods/charms/sounds/charm-equip.asset|
 |assets/prefabs/weapon mods/charms/sounds/charm-unequip.asset|
@@ -10106,7 +10117,6 @@
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/bandit_guard.aidesign.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/gen2/heavy.backpackhit.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/gen2/npcteam_scientist.asset|
-|assets/rust.ai/agents/npcplayer/humannpc/scientist/gen2/npcvoicelinedb.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/heavyscientist.oilrig.aidesign.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/heavyscientist-1.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/heavyscientist-2.asset|
@@ -10133,7 +10143,6 @@
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/scientist.peacekeeper.aidesign.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/scientist.roam.aidesign.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/scientist/scientist.spawnmovetovector3.aidesign.asset|
-|assets/rust.ai/agents/npcplayer/humannpc/testloadout.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/tunneldweller/tunneldwellera.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/tunneldweller/tunneldwellerb.asset|
 |assets/rust.ai/agents/npcplayer/humannpc/underwaterdweller/underwaterdwellera.asset|
@@ -10412,6 +10421,7 @@
 |assets/rust.ai/agents/wolf/wolf.population.asset|
 |assets/rust.ai/agents/wolf/wolf.skeleton.asset|
 |assets/rust.ai/agents/zombie/zombie.population.asset|
+|assets/scenes/prefabs/apartments complex/apartments_complex1.asset|
 |assets/scenes/prefabs/floating city/floating_cities_flat_terrain/floating_city_2_shorevector.asset|
 |assets/scenes/prefabs/floating city/floating_cities_flat_terrain/floating_city_3_shorevector.asset|
 |assets/scenes/prefabs/floating city/floating_cities_flat_terrain/floating_city_4_shorevector.asset|
@@ -10454,6 +10464,7 @@
 |assets/scenes/test/characteranimationandskinviewerscene/buttonstyle.asset|
 |assets/scenes/test/coastal_cliffs/coastal_cliffs_test.asset|
 |assets/scenes/test/waterworld/waterworld terrain.asset|
+|assets/scripts/client/meshpaint/colourpicker/tattoopalette.asset|
 |assets/scripts/entity/misc/f15/sound/f15e-flight-loop.asset|
 |assets/scripts/entity/misc/f15/sound/f15e-fly-by.asset|
 |assets/scripts/game/techtree/techtree.asset|
@@ -10468,7 +10479,6 @@
 |assets/scripts/game/techtree/techtreet3.asset|
 |assets/scripts/game/techtree/techtreet3_hardcore.asset|
 |assets/scripts/postprocessing/customposteffects/resources/custom post effects resources.asset|
-|assets/scripts/postprocessing/postprocessing/postprocessresources.asset|
 |assets/scripts/rendering/terrain/holeshapes/cube_holeshape.asset|
 |assets/scripts/rendering/terrain/holeshapes/cylinder_holeshape.asset|
 |assets/scripts/rendering/terrain/holeshapes/triangleprism_holeshape.asset|
