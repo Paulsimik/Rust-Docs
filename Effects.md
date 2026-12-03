@@ -668,7 +668,6 @@
 |assets/content/effects/crossbreed/pfx crossbreed plain.prefab|
 |assets/content/effects/crossbreed/pfx crossbreed yellow.prefab|
 |assets/content/effects/electrical/fx-fusebox-sparks.prefab|
-|assets/content/effects/explosions/effects - explosion.prefab|
 |assets/content/effects/explosions/explosion flame ballista incendiary.prefab|
 |assets/content/effects/explosions/explosion flame.prefab|
 |assets/content/effects/explosions/explosion grenade.prefab|
@@ -1092,6 +1091,7 @@
 |assets/prefabs/deployable/chair/effects/beanbag-chair-deploy.prefab|
 |assets/prefabs/deployable/chair/effects/beanbag-chair-destroy.prefab|
 |assets/prefabs/deployable/chair/effects/chair-deploy.prefab|
+|assets/prefabs/deployable/chair/effects/tattoo-chair-deploy.prefab|
 |assets/prefabs/deployable/chair/ice_throne/effects/icethrone-deploy.prefab|
 |assets/prefabs/deployable/chickencoop/effects/chicken-coop-chicken-hatch.prefab|
 |assets/prefabs/deployable/chickencoop/effects/chicken-coop-deploy.prefab|
@@ -1160,6 +1160,7 @@
 |assets/prefabs/deployable/playerioents/detectors/hbhfsensor/effects/detect_down.prefab|
 |assets/prefabs/deployable/playerioents/detectors/hbhfsensor/effects/detect_up.prefab|
 |assets/prefabs/deployable/playerioents/detectors/tincanalarm/effects/tin-can-alarm-deploy.prefab|
+|assets/prefabs/deployable/playerioents/detectors/tincanalarm/effects/tin-can-alarm-trip.prefab|
 |assets/prefabs/deployable/playerioents/electricfurnace/effects/electric-furnace-deploy.prefab|
 |assets/prefabs/deployable/playerioents/electricfurnace/skins/industrial_electric_furnace/effects/industrial-electric-furnace-deploy.prefab|
 |assets/prefabs/deployable/playerioents/industrialadaptors/effects/event lights.prefab|
@@ -1564,6 +1565,9 @@
 |assets/prefabs/tools/supply signal/effects/pullpin.prefab|
 |assets/prefabs/tools/supply signal/effects/throw.prefab|
 |assets/prefabs/tools/surveycharge/effects/deploy.prefab|
+|assets/prefabs/tools/tattoo_gun/effects/attack.prefab|
+|assets/prefabs/tools/tattoo_gun/effects/deploy.prefab|
+|assets/prefabs/tools/tattoo_gun/effects/swipe.prefab|
 |assets/prefabs/tools/wire/effects/plugeffect.prefab|
 |assets/prefabs/voiceaudio/boombox/effects/boombox-deploy.prefab|
 |assets/prefabs/voiceaudio/discoball/effects/disco-ball-deploy.prefab|
