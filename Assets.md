@@ -3172,7 +3172,6 @@
 |assets/content/sound/ambience/rain/ambience-snow-fall-heavy.ambience-def.asset|
 |assets/content/sound/ambience/rain/ambience-snow-fall-heavy.asset|
 |assets/content/sound/ambience/rain/roof-rain-sounds.asset|
-|assets/content/sound/ambience/rain/temprainfx/rainonroof_metal.asset|
 |assets/content/sound/ambience/river/ambience-river.ambience-def.asset|
 |assets/content/sound/ambience/river/ambience-river-base.ambience-list.asset|
 |assets/content/sound/ambience/river/river-loop.asset|
@@ -7190,6 +7189,7 @@
 |assets/prefabs/deployable/tattoochair/sound/tattoo-chair-ui-drop.asset|
 |assets/prefabs/deployable/tattoochair/sound/tattoo-chair-ui-grab.asset|
 |assets/prefabs/deployable/tattoochair/sound/tattoo-gun-movement-loop.asset|
+|assets/prefabs/deployable/tattoochair/sound/tattoo-gun-movement-loop-3p.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/experiment.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/workbench-tier-1-close.asset|
 |assets/prefabs/deployable/tier 1 workbench/sounds/workbench-tier-1-deploy.asset|
