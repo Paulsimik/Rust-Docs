@@ -2948,6 +2948,7 @@
 |assets/content/renderpipelinesettings/rendererfeatures/waterrendererfeature.asset|
 |assets/content/renderpipelinesettings/skinviewerrenderer.asset|
 |assets/content/renderpipelinesettings/skinviewerviewmodelrenderer.asset|
+|assets/content/shaders/shaderwarmuplist.asset|
 |assets/content/shaders/subsurfaceprofiles/ssp_skindefault.asset|
 |assets/content/sound/ambience/ambience-none.ambience-def.asset|
 |assets/content/sound/ambience/animals/sting-coyote/sting-coyote.ambience-def.asset|
