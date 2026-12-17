@@ -1129,6 +1129,7 @@
 |assets/prefabs/deployable/hopper/effects/human corpse ingestion.prefab|
 |assets/prefabs/deployable/hopper/effects/other flesh ingestion.prefab|
 |assets/prefabs/deployable/lantern/effects/lantern-deploy.prefab|
+|assets/prefabs/deployable/large wood storage/effects/large-hazmat-box-deploy.prefab|
 |assets/prefabs/deployable/large wood storage/effects/large-wood-box-deploy.prefab|
 |assets/prefabs/deployable/large wood storage/skins/abyss_dlc_large_wood_box/effects/abyss-storage-deploy.prefab|
 |assets/prefabs/deployable/large wood storage/skins/industrial_dlc/effects/industrial-storage-deploy.prefab|
