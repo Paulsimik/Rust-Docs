@@ -87,6 +87,7 @@
 |assets/bundled/prefabs/ui/menu2/_components/header/menuui2_navbar_optionsbtn_warning.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/demos/buttonrow_demolist.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premium_managebutton.asset|
+|assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premium_monthtab.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/premium/menuui2_premium_planbutton.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/premium/premiumcrateshowcasepost.asset|
 |assets/bundled/prefabs/ui/menu2/_modals/premium/premiumskinviewerpost.asset|
@@ -211,7 +212,6 @@
 |assets/content/accessibility/nametagteam.asset|
 |assets/content/accessibility/treemarkerdecalcollection.asset|
 |assets/content/building/parts/m_boat_wood/m_boat_door_colliders.asset|
-|assets/content/building/parts/shipping_container/shippingcontainercolourlookup.asset|
 |assets/content/config/entitycolourswaplookup.asset|
 |assets/content/config/powergridstageconfig.asset|
 |assets/content/developer/drawcollidersconfig.asset|
@@ -5180,6 +5180,7 @@
 |assets/content/structures/rentable_shops/sounds/rental-shop-open.asset|
 |assets/content/structures/rentable_shops/sounds/rental-shop-open-neon.asset|
 |assets/content/structures/satellite dish tower/sound/satellite-dish-turn-loop.asset|
+|assets/content/ui/deathscreen/deathscreenstyle.asset|
 |assets/content/ui/fonts/_nonenglish/arabic/notosansarabic-bold sdf.asset|
 |assets/content/ui/fonts/_nonenglish/arabic/notosansarabic-regular sdf.asset|
 |assets/content/ui/fonts/_nonenglish/chinese/notosanscjksc-bold chinese dynamic sdf.asset|
@@ -5227,6 +5228,8 @@
 |assets/content/ui/gameui/emoji/dlc/industrial/industrial_trash.emoji.asset|
 |assets/content/ui/gameui/emoji/dlc/jungledlc/jungle_bush.emoji.asset|
 |assets/content/ui/gameui/emoji/dlc/jungledlc/jungle_sick.emoji.asset|
+|assets/content/ui/gameui/emoji/dlc/premium.hazmat/emoji.hazmat.premium.asset|
+|assets/content/ui/gameui/emoji/dlc/premium.hazmat/premium_hazmat.emoji.asset|
 |assets/content/ui/gameui/emoji/exclamation.emoji.asset|
 |assets/content/ui/gameui/emoji/eyebrow.emoji.asset|
 |assets/content/ui/gameui/emoji/eyes.emoji.asset|
@@ -6173,7 +6176,6 @@
 |assets/editor/rust/terrainmeshbakesettings.asset|
 |assets/editor/rust/terraintomeshutilityconfig.asset|
 |assets/manifest.asset|
-|assets/panels/resources/panelsshaders.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_hard.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_normal.asset|
 |assets/plugins/ezsoftbone/tests/presets/sbmat_default_soft.asset|
@@ -6290,6 +6292,7 @@
 |assets/prefabs/building/door.hinged/door.hinged.metal.skinnable.asset|
 |assets/prefabs/building/door.hinged/door.hinged.toptier.skinnable.asset|
 |assets/prefabs/building/door.hinged/door.hinged.wood.skinnable.asset|
+|assets/prefabs/building/door.hinged/skins/hazmat_metal_door/hazmat.door.hinged.metal.skin.asset|
 |assets/prefabs/building/door.hinged/skins/premium_founders_door/door.hinged.metal.founders.skin.asset|
 |assets/prefabs/building/door.hinged/sound/metal-door-deploy.asset|
 |assets/prefabs/building/door.hinged/sound/wood-door-deploy.asset|
@@ -6408,6 +6411,9 @@
 |assets/prefabs/clothes/hat.deerskullmask/hat.deerskullmask.skinnable.asset|
 |assets/prefabs/clothes/hat.knightsarmour/hat.knightarmour.skin.asset|
 |assets/prefabs/clothes/hat.miner/hat.miner.skinnable.asset|
+|assets/prefabs/clothes/hat.nutcracker/cloth.nutcrackergoatee.asset|
+|assets/prefabs/clothes/hat.nutcracker/hat.nutcracker.skeleton.asset|
+|assets/prefabs/clothes/hat.nutcracker/hat.nutcracker.skin.asset|
 |assets/prefabs/clothes/hat.riot/hat.riot.skinnable.asset|
 |assets/prefabs/clothes/hat.wellipets/cloth.wellipetshat.asset|
 |assets/prefabs/clothes/hat.wellipets/hat.wellipets.sitem.asset|
@@ -6872,6 +6878,12 @@
 |assets/prefabs/deployable/large wood storage/skins/component_storage_boxes_dlc/box_sulfur/box.wooden.large.component.sulfur.skin.asset|
 |assets/prefabs/deployable/large wood storage/skins/component_storage_boxes_dlc/box_tools/box.wooden.large.component.tools.skin.asset|
 |assets/prefabs/deployable/large wood storage/skins/component_storage_boxes_dlc/box_wood/box.wooden.large.component.wood.skin.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/box.hazmat.large.skin.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/sound/hazmat-large-box-close.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/sound/hazmat-large-box-deploy.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/sound/hazmat-large-box-open.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/sound/hazmat-large-box-ui-drop.asset|
+|assets/prefabs/deployable/large wood storage/skins/hazmat_large_box/sound/hazmat-large-box-ui-pickup.asset|
 |assets/prefabs/deployable/large wood storage/skins/industrial_dlc/industrial_storage_horizontal/industrial.storage.horizontal.skin.asset|
 |assets/prefabs/deployable/large wood storage/skins/industrial_dlc/industrial_storage_vertical/industrial.storage.vertical.skin.asset|
 |assets/prefabs/deployable/large wood storage/skins/industrial_dlc/sound/industrial-storage-close.asset|
@@ -7313,6 +7325,7 @@
 |assets/prefabs/deployable/youtooz_figurines/youtooz_hazmat.skin.asset|
 |assets/prefabs/deployable/youtooz_figurines/youtooz_heavy.skin.asset|
 |assets/prefabs/dlc.warhammer.asset|
+|assets/prefabs/dlc/bundle_sitems/frosty_festive_bundle.asset|
 |assets/prefabs/dlc/bundle_sitems/spooky_halloween_decor_pack.asset|
 |assets/prefabs/dlc/pack_sitems/artist_pack/artist.pack.dlc.sitem.asset|
 |assets/prefabs/dlc/pack_sitems/balloon_pack/balloon.pack.dlc.sitem.asset|
@@ -8557,6 +8570,7 @@
 |assets/prefabs/tools/spraycan/sprays/skins/industrial.dlc/spray.decal.industrial_dlc_toxic.itemskin.asset|
 |assets/prefabs/tools/spraycan/sprays/skins/jungledlc/spray.decal.jungledlc_skull.itemskin.asset|
 |assets/prefabs/tools/spraycan/sprays/skins/jungledlc/spray.decal.jungledlc_tiger.itemskin.asset|
+|assets/prefabs/tools/spraycan/sprays/skins/premium.hazmat/spray.hazmat.premium.itemskin.asset|
 |assets/prefabs/tools/spraycan/sprays/spray.decal.beancan.itemskin.asset|
 |assets/prefabs/tools/spraycan/sprays/spray.decal.candlehat.itemskin.asset|
 |assets/prefabs/tools/spraycan/sprays/spray.decal.facepunch.itemskin.asset|
@@ -8753,6 +8767,9 @@
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/ceilingpaper.manor.skin.asset|
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/floorpaper.cultist.tile.skin.asset|
 |assets/prefabs/wallpaper/skins/2026-10_halloween/skin_assets/wallpaper.derelict.wood.skin.asset|
+|assets/prefabs/wallpaper/skins/2026-12_xmas/skin_assets/ceilingpaper.frosty.wood.skin.asset|
+|assets/prefabs/wallpaper/skins/2026-12_xmas/skin_assets/floorpaper.xmas.tiles.b.skin.asset|
+|assets/prefabs/wallpaper/skins/2026-12_xmas/skin_assets/wallpaper.festive.foliage.skin.asset|
 |assets/prefabs/wallpaper/skins/premium/cobalt/skin_assets/wallpaper.cobalt.atom.skin.asset|
 |assets/prefabs/wallpaper/skins/premium/cobalt/skin_assets/wallpaper.cobalt.helix.skin.asset|
 |assets/prefabs/wallpaper/sound/wallpaper-deploy.asset|
@@ -8776,8 +8793,10 @@
 |assets/prefabs/weapon mods/charms/charm_prefabs/canbe_charms/charm_whenswipe/accessory.wipe.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/canbe_charms/frogboots/accessory.frog.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/genericcircle/accessory.circle.asset|
+|assets/prefabs/weapon mods/charms/charm_prefabs/nutcrackermask/accessory.nutcracker.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/pixelsmg/accessory.smg.asset|
 |assets/prefabs/weapon mods/charms/charm_prefabs/vip_charms/charm_cobalt/accessory.cobalt.asset|
+|assets/prefabs/weapon mods/charms/charm_prefabs/vip_charms/charm_hazmat/accessory.hazmat.asset|
 |assets/prefabs/weapon mods/charms/cm_charm.asset|
 |assets/prefabs/weapon mods/charms/sounds/charm-equip.asset|
 |assets/prefabs/weapon mods/charms/sounds/charm-unequip.asset|
@@ -9465,6 +9484,7 @@
 |assets/prefabs/weapons/paintball_gun/sound/paintball-gun-reload-raise-01.asset|
 |assets/prefabs/weapons/paintball_gun/sound/paintball-gun-reload-start-01.asset|
 |assets/prefabs/weapons/pickaxe/pickaxe.skinnable.asset|
+|assets/prefabs/weapons/pickaxe/skins/hazmat_pickaxe/hazmat.pickaxe.skin.asset|
 |assets/prefabs/weapons/pickaxe/sound/pickaxe-attack.asset|
 |assets/prefabs/weapons/pickaxe/sound/pickaxe-attack-3p.asset|
 |assets/prefabs/weapons/pickaxe/sound/pickaxe-deploy.asset|
@@ -9511,6 +9531,10 @@
 |assets/prefabs/weapons/revolver/sound/revolver-prime-striker.asset|
 |assets/prefabs/weapons/revolver/sound/revolver-shut-cylinder.asset|
 |assets/prefabs/weapons/rock/rock.skinnable.asset|
+|assets/prefabs/weapons/rock/sculptable/ice/rock.sculptable.ice.sdf.asset|
+|assets/prefabs/weapons/rock/sculptable/ice/rock.sculptable.ice.skin.asset|
+|assets/prefabs/weapons/rock/sculptable/rock.sculptable.sdf.asset|
+|assets/prefabs/weapons/rock/sculptable/rock.sculptable.skin.asset|
 |assets/prefabs/weapons/rock/skins/rock_a_jungle/rock.a.jungle.skin.asset|
 |assets/prefabs/weapons/rock/sound/rock-deploy-3p.asset|
 |assets/prefabs/weapons/rocketlauncher/rocket_launcher.skinnable.asset|
